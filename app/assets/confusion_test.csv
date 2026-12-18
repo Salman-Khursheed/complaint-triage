@@ -1,0 +1,101 @@
+true,predicted,complaints,share_of_true
+Credit reporting,Credit reporting,23407,0.9461196443007276
+Credit reporting,Debt collection,810,0.032740501212611156
+Credit reporting,Money transfer,37,0.0014955537590945836
+Credit reporting,Checking/savings,67,0.002708164915117219
+Credit reporting,Credit card,190,0.007679870654810024
+Credit reporting,Mortgage,83,0.003354890864995958
+Credit reporting,Student loan,63,0.0025464834276475346
+Credit reporting,Vehicle loan,76,0.0030719482619240095
+Credit reporting,Payday/personal loan,6,0.00024252223120452707
+Credit reporting,Other,1,4.0420371867421184e-05
+Debt collection,Credit reporting,1819,0.3471374045801527
+Debt collection,Debt collection,3226,0.6156488549618321
+Debt collection,Money transfer,19,0.0036259541984732823
+Debt collection,Checking/savings,36,0.006870229007633588
+Debt collection,Credit card,80,0.015267175572519083
+Debt collection,Mortgage,19,0.0036259541984732823
+Debt collection,Student loan,5,0.0009541984732824427
+Debt collection,Vehicle loan,33,0.006297709923664122
+Debt collection,Payday/personal loan,3,0.0005725190839694657
+Debt collection,Other,0,0.0
+Money transfer,Credit reporting,78,0.026841018582243633
+Money transfer,Debt collection,6,0.0020646937370956643
+Money transfer,Money transfer,2358,0.811424638678596
+Money transfer,Checking/savings,414,0.14246386785960083
+Money transfer,Credit card,42,0.014452856159669649
+Money transfer,Mortgage,4,0.0013764624913971094
+Money transfer,Student loan,1,0.00034411562284927734
+Money transfer,Vehicle loan,2,0.0006882312456985547
+Money transfer,Payday/personal loan,1,0.00034411562284927734
+Money transfer,Other,0,0.0
+Checking/savings,Credit reporting,168,0.05417607223476298
+Checking/savings,Debt collection,12,0.003869719445340213
+Checking/savings,Money transfer,314,0.10125765881973557
+Checking/savings,Checking/savings,2488,0.8023218316672042
+Checking/savings,Credit card,110,0.03547242824895195
+Checking/savings,Mortgage,2,0.0006449532408900354
+Checking/savings,Student loan,1,0.0003224766204450177
+Checking/savings,Vehicle loan,5,0.0016123831022250886
+Checking/savings,Payday/personal loan,0,0.0
+Checking/savings,Other,1,0.0003224766204450177
+Credit card,Credit reporting,529,0.1952029520295203
+Credit card,Debt collection,88,0.03247232472324723
+Credit card,Money transfer,79,0.02915129151291513
+Credit card,Checking/savings,222,0.08191881918819188
+Credit card,Credit card,1779,0.6564575645756457
+Credit card,Mortgage,1,0.00036900369003690036
+Credit card,Student loan,0,0.0
+Credit card,Vehicle loan,3,0.001107011070110701
+Credit card,Payday/personal loan,5,0.0018450184501845018
+Credit card,Other,4,0.0014760147601476014
+Mortgage,Credit reporting,129,0.12835820895522387
+Mortgage,Debt collection,23,0.022885572139303482
+Mortgage,Money transfer,11,0.010945273631840797
+Mortgage,Checking/savings,31,0.030845771144278607
+Mortgage,Credit card,14,0.013930348258706468
+Mortgage,Mortgage,789,0.7850746268656716
+Mortgage,Student loan,3,0.0029850746268656717
+Mortgage,Vehicle loan,0,0.0
+Mortgage,Payday/personal loan,5,0.004975124378109453
+Mortgage,Other,0,0.0
+Student loan,Credit reporting,408,0.42323651452282157
+Student loan,Debt collection,28,0.029045643153526972
+Student loan,Money transfer,10,0.01037344398340249
+Student loan,Checking/savings,23,0.023858921161825725
+Student loan,Credit card,5,0.005186721991701245
+Student loan,Mortgage,8,0.008298755186721992
+Student loan,Student loan,476,0.49377593360995853
+Student loan,Vehicle loan,0,0.0
+Student loan,Payday/personal loan,6,0.006224066390041493
+Student loan,Other,0,0.0
+Vehicle loan,Credit reporting,275,0.3428927680798005
+Vehicle loan,Debt collection,58,0.07231920199501247
+Vehicle loan,Money transfer,2,0.0024937655860349127
+Vehicle loan,Checking/savings,33,0.04114713216957606
+Vehicle loan,Credit card,25,0.03117206982543641
+Vehicle loan,Mortgage,10,0.012468827930174564
+Vehicle loan,Student loan,0,0.0
+Vehicle loan,Vehicle loan,389,0.4850374064837905
+Vehicle loan,Payday/personal loan,10,0.012468827930174564
+Vehicle loan,Other,0,0.0
+Payday/personal loan,Credit reporting,129,0.2860310421286031
+Payday/personal loan,Debt collection,70,0.15521064301552107
+Payday/personal loan,Money transfer,20,0.04434589800443459
+Payday/personal loan,Checking/savings,43,0.09534368070953436
+Payday/personal loan,Credit card,53,0.11751662971175167
+Payday/personal loan,Mortgage,12,0.026607538802660754
+Payday/personal loan,Student loan,2,0.004434589800443459
+Payday/personal loan,Vehicle loan,20,0.04434589800443459
+Payday/personal loan,Payday/personal loan,102,0.2261640798226164
+Payday/personal loan,Other,0,0.0
+Other,Credit reporting,134,0.25475285171102663
+Other,Debt collection,68,0.12927756653992395
+Other,Money transfer,90,0.17110266159695817
+Other,Checking/savings,81,0.15399239543726237
+Other,Credit card,55,0.10456273764258556
+Other,Mortgage,11,0.02091254752851711
+Other,Student loan,0,0.0
+Other,Vehicle loan,0,0.0
+Other,Payday/personal loan,1,0.0019011406844106464
+Other,Other,86,0.1634980988593156

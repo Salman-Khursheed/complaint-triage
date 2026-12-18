@@ -77,10 +77,20 @@ complaint-triage/
   README.md
   data/raw/          original download, never edited (not committed)
   data/processed/    cleaned data and embeddings (not committed)
-  models/            fitted pipelines (not committed)
+  models/            tfidf_logreg.joblib (the V1 model the app serves); other models not committed
   notebooks/         01_explore ... 06_explain_errors
   reports/           figures/, findings.md, results_summary.md, score files
+  src/triage/        data, train, threshold, predict (route), explain, samples, pipeline
+  app/               Streamlit app: streamlit_app.py, pages/, assets/
+  tests/             pytest, including Streamlit AppTest for every page
+  MODEL_CARD.md
 ```
+
+## Web app
+
+A Streamlit app on top of the V1 model: paste a complaint or pick one of 40 February test complaints, and see the predicted team, its confidence against the 0.73 threshold, the second choice and the words that drove the answer. Other pages show the coverage vs accuracy trade-off, where the model fails, and the [model card](MODEL_CARD.md).
+
+![Route a complaint](reports/figures/app_route.jpg)
 
 ## Project outcomes
 
@@ -101,6 +111,18 @@ pip install sentence-transformers   # only for notebook 04 (pulls in PyTorch)
 ```
 
 3. Run the notebooks in order. Notebook 04 encodes all complaints once (about 50 minutes on a laptop CPU) and caches the result.
+
+The pipeline and the app (Python 3.12):
+
+```
+pip install -r requirements-dev.txt
+pip install -e . --no-deps
+python -m triage.pipeline all          # clean, retrain, check against V1, write app/assets (about 4 minutes)
+streamlit run app/streamlit_app.py
+pytest
+```
+
+The CFPB file server usually refuses scripted downloads (HTTP 403); if `python -m triage.pipeline download` fails, it prints where to download the batch by hand.
 
 Versions used: Python 3.12.16, pandas 3.1.0, scikit-learn 1.9.1, sentence-transformers 6.3.0, torch 2.15.0 (CPU).
 

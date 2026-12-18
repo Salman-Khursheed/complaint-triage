@@ -1,8 +1,9 @@
 # Data: download from the CFPB narratives archive (see README); processed files are regenerated
 data/
 
-# Fitted models stay local for now
-models/
+# Fitted models: the V1 model (16 MB) is committed for the app; anything else stays local
+models/*
+!models/tfidf_logreg.joblib
 
 # Python / Jupyter clutter
 __pycache__/
