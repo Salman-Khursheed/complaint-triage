@@ -1,3 +1,25 @@
-﻿data/
+# Data: download from the CFPB narratives archive (see README); processed files are regenerated
+data/
+
+# Fitted models stay local for now
 models/
+
+# Python / Jupyter clutter
+__pycache__/
+*.pyc
 .ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Secrets: never committed
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
