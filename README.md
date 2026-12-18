@@ -1,5 +1,10 @@
 # Complaint Triage with NLP
 
+[![Try it live](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://complaint-routing-demo.streamlit.app)
+[![CI](https://github.com/Salman-Khursheed/complaint-triage/actions/workflows/ci.yml/badge.svg)](https://github.com/Salman-Khursheed/complaint-triage/actions/workflows/ci.yml)
+
+**Try it live:** [complaint-routing-demo.streamlit.app](https://complaint-routing-demo.streamlit.app) (the app sleeps when unused and takes about 30 seconds to wake).
+
 Route consumer complaints to the right product team automatically, using only the text the customer wrote. Complaints the model isn't confident about, go to a person.
 
 
@@ -89,6 +94,8 @@ complaint-triage/
 ## Web app
 
 A Streamlit app on top of the V1 model: paste a complaint or pick one of 40 February test complaints, and see the predicted team, its confidence against the 0.73 threshold, the second choice and the words that drove the answer. Other pages show the coverage vs accuracy trade-off, where the model fails, and the [model card](MODEL_CARD.md).
+
+Live: [complaint-routing-demo.streamlit.app](https://complaint-routing-demo.streamlit.app).
 
 ![Route a complaint](reports/figures/app_route.jpg)
 
